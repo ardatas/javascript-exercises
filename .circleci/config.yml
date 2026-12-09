@@ -1,11 +1,13 @@
 version: 2.1
 
 orbs:
-  node: circleci/node@5.1.0
+  node: circleci/node@7.3.0
 
 jobs:
   test-solutions:
-    executor: node/default
+    executor:
+      name: node/default
+      tag: "26.13.1"
     steps: 
       - checkout
       - node/install-packages:
